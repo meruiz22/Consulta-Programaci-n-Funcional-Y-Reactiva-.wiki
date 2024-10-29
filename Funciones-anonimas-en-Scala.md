@@ -16,7 +16,7 @@ En Scala, son muy útiles para operaciones rápidas y sencillas, como pasar una 
  ```scala
 (x: Int) => x + 1
 ``` 
-```scala
+
 
 ## Bibliografía
 * Anonymous functions. (s. f.). Scala Documentation. https://docs.scala-lang.org/scala3/book/fun-anonymous-functions.html
