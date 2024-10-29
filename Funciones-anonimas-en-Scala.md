@@ -9,8 +9,8 @@ En Scala, son muy útiles para operaciones rápidas y sencillas, como pasar una 
 
 ### Características de funciones anónimas en Scala 
 
-*Sintaxis: Se pueden escribir de manera muy compacta.
-*Uso en Métodos de Colección: Son frecuentemente utilizadas con métodos como map, filter, y foreach.
-*Flexibilidad: Pueden ser definidas en línea donde se necesiten.
+* Sintaxis: Se pueden escribir de manera muy compacta.
+* Uso en Métodos de Colección: Son frecuentemente utilizadas con métodos como map, filter, y foreach.
+* Flexibilidad: Pueden ser definidas en línea donde se necesiten.
 
 
