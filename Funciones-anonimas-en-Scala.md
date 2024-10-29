@@ -14,8 +14,7 @@ En Scala, son muy útiles para operaciones rápidas y sencillas, como pasar una 
 * Flexibilidad: Pueden ser definidas en línea donde se necesiten.
 
  La siguiente expresión crea una función incrementador para números enteros:
-´´´scala
-
+ ```scala
 (x: Int) => x + 1
 
 ## Bibliografía
