@@ -13,7 +13,8 @@ En Scala, son muy útiles para operaciones rápidas y sencillas, como pasar una 
 * Uso en Métodos de Colección: Son frecuentemente utilizadas con métodos como map, filter, y foreach.
 * Flexibilidad: Pueden ser definidas en línea donde se necesiten.
 
- La siguiente expresión crea una función incrementadora para números enteros:
+ La siguiente expresión crea una función incrementador para números enteros:
+
 (x: Int) => x + 1
 
 ## Bibliografía
