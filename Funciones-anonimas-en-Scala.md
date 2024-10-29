@@ -10,13 +10,14 @@ En Scala, son muy útiles para operaciones rápidas y sencillas, como pasar una 
 ### Características de funciones anónimas en Scala 
 
 * Sintaxis: Se pueden escribir de manera muy compacta.
-* Uso en Métodos de Colección: Son frecuentemente utilizadas con métodos como map, filter, y foreach.
 * Flexibilidad: Pueden ser definidas en línea donde se necesiten.
 
  La siguiente expresión crea una función incrementador para números enteros:
  ```scala
 (x: Int) => x + 1
-´´´
+``` 
+```scala
+
 ## Bibliografía
 * Anonymous functions. (s. f.). Scala Documentation. https://docs.scala-lang.org/scala3/book/fun-anonymous-functions.html
 * Sintaxis de funciones anónimas - Scala Documentation. (s. f.). https://scalajp.github.io/scala.github.com/es/tutorials/tour/anonymous-function-syntax.html 
