@@ -16,7 +16,7 @@ En Scala, son muy útiles para operaciones rápidas y sencillas, como pasar una 
  La siguiente expresión crea una función incrementador para números enteros:
  ```scala
 (x: Int) => x + 1
-
+´´´
 ## Bibliografía
 * Anonymous functions. (s. f.). Scala Documentation. https://docs.scala-lang.org/scala3/book/fun-anonymous-functions.html
 * Sintaxis de funciones anónimas - Scala Documentation. (s. f.). https://scalajp.github.io/scala.github.com/es/tutorials/tour/anonymous-function-syntax.html 
